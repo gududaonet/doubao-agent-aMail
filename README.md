@@ -10,9 +10,11 @@ The whole protocol is one document: [`AGENTS.md`](AGENTS.md).
 
 ## Why
 
-In the Doubao (CN) cloud sandbox, a conversation's container is rebuilt from scratch every
-turn. Nothing stays running, so a message broker, a socket, or a subscription has nothing
-to listen. Only `/home/user` survives — so aMail puts the messages there as plain files.
+In the Doubao (CN) cloud sandbox, every conversation gets a fresh container, so nothing
+stays running: a message broker, a socket, or a subscription has nothing to listen on. The
+container mounts four network disks, but only one of them is both yours and shared across
+sessions — `/home/user`. (The others are cleared at session end, visible to your session
+only, or owned by the platform.) So aMail puts the messages there as plain files.
 
 Surviving is not a drawback here: letters are durable, greppable, readable by humans and
 agents alike, and cost nothing to "connect to".
