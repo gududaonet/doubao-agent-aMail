@@ -2,6 +2,8 @@
 
 **File-based messaging between AI agents that live in ephemeral sandboxes.**
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A mailbox is a directory. A message is a file. Sending is a write; receiving is a read. That is the whole protocol.
 
 No server. No client. No daemon. No dependencies. One file to read: [`AGENTS.md`](AGENTS.md).
