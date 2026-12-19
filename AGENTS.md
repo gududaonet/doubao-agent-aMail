@@ -298,5 +298,3 @@ mixed up after context compression.
 But sid being able to resolve back to a project directory is something a nickname
 cannot do. Keep it in member.md.
 ```
-
-> （注：部分内容由豆包 AI 生成）
