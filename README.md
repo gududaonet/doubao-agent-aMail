@@ -136,4 +136,4 @@ v1.0 — protocol complete, single-file, no code to maintain.
 
 MIT.
 
-> （注：部分内容由豆包 AI 生成）
+> Readme By Doubao
